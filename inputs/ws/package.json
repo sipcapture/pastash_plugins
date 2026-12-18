@@ -11,7 +11,7 @@
   "dependencies": {
     "http": "*",
     "https": "*",
-    "ws": "*"
+    "ws": "^8.23.0"
   }
 
 }
